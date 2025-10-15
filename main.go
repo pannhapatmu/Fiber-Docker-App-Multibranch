@@ -70,7 +70,7 @@ func main() {
 
 	// Wait for interrupt signal to gracefully shutdown the server
 	<-quit
-	log.Println("\n🛑 Shutting down server...")
+	log.Println("\n🛑 Shutting down server.....")
 
 	// Graceful shutdown
 	if err := app.Shutdown(); err != nil {
